@@ -10,7 +10,7 @@ app.use(
     createProxyMiddleware({
         target: 'http://hello:3002',
         changeOrigin: true,
-        pathReWrite: {'^/api/hello': '/' }
+        pathRewrite: {'^/api/hello': '/' }
     })
 );
 
@@ -21,7 +21,7 @@ app.use(
     createProxyMiddleware({
         target: 'http://index:3003',
         changeOrigin: true,
-        pathReWrite: {'^/api/index': '/' }
+        pathRewrite: {'^/api/index': '/' }
     })
 );
 
